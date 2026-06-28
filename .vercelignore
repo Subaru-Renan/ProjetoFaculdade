@@ -1,0 +1,3 @@
+backend/
+*.pyc
+__pycache__/

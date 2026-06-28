@@ -1,0 +1,902 @@
+[
+  {
+    "name": "Afghanistan",
+    "population": 40218234,
+    "area": 652230,
+    "density": 61.66,
+    "flag": "https://flagcdn.com/w320/af.png",
+    "code": "AF",
+    "region": "Asia"
+  },
+  {
+    "name": "Albania",
+    "population": 2877797,
+    "area": 28748,
+    "density": 100.1,
+    "flag": "https://flagcdn.com/w320/al.png",
+    "code": "AL",
+    "region": "Europe"
+  },
+  {
+    "name": "Algeria",
+    "population": 44616624,
+    "area": 2381741,
+    "density": 18.74,
+    "flag": "https://flagcdn.com/w320/dz.png",
+    "code": "DZ",
+    "region": "Africa"
+  },
+  {
+    "name": "Angola",
+    "population": 32866272,
+    "area": 1246700,
+    "density": 26.36,
+    "flag": "https://flagcdn.com/w320/ao.png",
+    "code": "AO",
+    "region": "Africa"
+  },
+  {
+    "name": "Argentina",
+    "population": 45376763,
+    "area": 2780400,
+    "density": 16.32,
+    "flag": "https://flagcdn.com/w320/ar.png",
+    "code": "AR",
+    "region": "Americas"
+  },
+  {
+    "name": "Australia",
+    "population": 25687041,
+    "area": 7692024,
+    "density": 3.34,
+    "flag": "https://flagcdn.com/w320/au.png",
+    "code": "AU",
+    "region": "Oceania"
+  },
+  {
+    "name": "Austria",
+    "population": 9006398,
+    "area": 83871,
+    "density": 107.38,
+    "flag": "https://flagcdn.com/w320/at.png",
+    "code": "AT",
+    "region": "Europe"
+  },
+  {
+    "name": "Bangladesh",
+    "population": 166303498,
+    "area": 147570,
+    "density": 1127.05,
+    "flag": "https://flagcdn.com/w320/bd.png",
+    "code": "BD",
+    "region": "Asia"
+  },
+  {
+    "name": "Belgium",
+    "population": 11555997,
+    "area": 30528,
+    "density": 378.37,
+    "flag": "https://flagcdn.com/w320/be.png",
+    "code": "BE",
+    "region": "Europe"
+  },
+  {
+    "name": "Bolivia",
+    "population": 11673029,
+    "area": 1098581,
+    "density": 10.63,
+    "flag": "https://flagcdn.com/w320/bo.png",
+    "code": "BO",
+    "region": "Americas"
+  },
+  {
+    "name": "Brazil",
+    "population": 214326223,
+    "area": 8515767,
+    "density": 25.17,
+    "flag": "https://flagcdn.com/w320/br.png",
+    "code": "BR",
+    "region": "Americas"
+  },
+  {
+    "name": "Cambodia",
+    "population": 16718965,
+    "area": 181035,
+    "density": 92.35,
+    "flag": "https://flagcdn.com/w320/kh.png",
+    "code": "KH",
+    "region": "Asia"
+  },
+  {
+    "name": "Cameroon",
+    "population": 26545863,
+    "area": 475442,
+    "density": 55.83,
+    "flag": "https://flagcdn.com/w320/cm.png",
+    "code": "CM",
+    "region": "Africa"
+  },
+  {
+    "name": "Canada",
+    "population": 38246108,
+    "area": 9984670,
+    "density": 3.83,
+    "flag": "https://flagcdn.com/w320/ca.png",
+    "code": "CA",
+    "region": "Americas"
+  },
+  {
+    "name": "Chile",
+    "population": 19116201,
+    "area": 756102,
+    "density": 25.28,
+    "flag": "https://flagcdn.com/w320/cl.png",
+    "code": "CL",
+    "region": "Americas"
+  },
+  {
+    "name": "China",
+    "population": 1412600000,
+    "area": 9706961,
+    "density": 145.54,
+    "flag": "https://flagcdn.com/w320/cn.png",
+    "code": "CN",
+    "region": "Asia"
+  },
+  {
+    "name": "Colombia",
+    "population": 51265844,
+    "area": 1141748,
+    "density": 44.9,
+    "flag": "https://flagcdn.com/w320/co.png",
+    "code": "CO",
+    "region": "Americas"
+  },
+  {
+    "name": "Congo",
+    "population": 5835806,
+    "area": 342000,
+    "density": 17.06,
+    "flag": "https://flagcdn.com/w320/cg.png",
+    "code": "CG",
+    "region": "Africa"
+  },
+  {
+    "name": "Costa Rica",
+    "population": 5094114,
+    "area": 51100,
+    "density": 99.69,
+    "flag": "https://flagcdn.com/w320/cr.png",
+    "code": "CR",
+    "region": "Americas"
+  },
+  {
+    "name": "Croatia",
+    "population": 3871833,
+    "area": 56594,
+    "density": 68.41,
+    "flag": "https://flagcdn.com/w320/hr.png",
+    "code": "HR",
+    "region": "Europe"
+  },
+  {
+    "name": "Cuba",
+    "population": 11326616,
+    "area": 109884,
+    "density": 103.08,
+    "flag": "https://flagcdn.com/w320/cu.png",
+    "code": "CU",
+    "region": "Americas"
+  },
+  {
+    "name": "Czech Republic",
+    "population": 10724558,
+    "area": 78867,
+    "density": 135.99,
+    "flag": "https://flagcdn.com/w320/cz.png",
+    "code": "CZ",
+    "region": "Europe"
+  },
+  {
+    "name": "Denmark",
+    "population": 5831404,
+    "area": 43094,
+    "density": 135.31,
+    "flag": "https://flagcdn.com/w320/dk.png",
+    "code": "DK",
+    "region": "Europe"
+  },
+  {
+    "name": "Dominican Republic",
+    "population": 10953703,
+    "area": 48671,
+    "density": 225.04,
+    "flag": "https://flagcdn.com/w320/do.png",
+    "code": "DO",
+    "region": "Americas"
+  },
+  {
+    "name": "DR Congo",
+    "population": 89561403,
+    "area": 2344858,
+    "density": 38.19,
+    "flag": "https://flagcdn.com/w320/cd.png",
+    "code": "CD",
+    "region": "Africa"
+  },
+  {
+    "name": "Ecuador",
+    "population": 17643060,
+    "area": 283561,
+    "density": 62.22,
+    "flag": "https://flagcdn.com/w320/ec.png",
+    "code": "EC",
+    "region": "Americas"
+  },
+  {
+    "name": "Egypt",
+    "population": 102334404,
+    "area": 1002450,
+    "density": 102.08,
+    "flag": "https://flagcdn.com/w320/eg.png",
+    "code": "EG",
+    "region": "Africa"
+  },
+  {
+    "name": "Ethiopia",
+    "population": 120283026,
+    "area": 1104300,
+    "density": 108.92,
+    "flag": "https://flagcdn.com/w320/et.png",
+    "code": "ET",
+    "region": "Africa"
+  },
+  {
+    "name": "Finland",
+    "population": 5530719,
+    "area": 338424,
+    "density": 16.34,
+    "flag": "https://flagcdn.com/w320/fi.png",
+    "code": "FI",
+    "region": "Europe"
+  },
+  {
+    "name": "France",
+    "population": 67391582,
+    "area": 551695,
+    "density": 122.15,
+    "flag": "https://flagcdn.com/w320/fr.png",
+    "code": "FR",
+    "region": "Europe"
+  },
+  {
+    "name": "Germany",
+    "population": 83240525,
+    "area": 357114,
+    "density": 233.09,
+    "flag": "https://flagcdn.com/w320/de.png",
+    "code": "DE",
+    "region": "Europe"
+  },
+  {
+    "name": "Ghana",
+    "population": 31072940,
+    "area": 238533,
+    "density": 130.27,
+    "flag": "https://flagcdn.com/w320/gh.png",
+    "code": "GH",
+    "region": "Africa"
+  },
+  {
+    "name": "Greece",
+    "population": 10718565,
+    "area": 131990,
+    "density": 81.21,
+    "flag": "https://flagcdn.com/w320/gr.png",
+    "code": "GR",
+    "region": "Europe"
+  },
+  {
+    "name": "Guatemala",
+    "population": 16858333,
+    "area": 108889,
+    "density": 154.82,
+    "flag": "https://flagcdn.com/w320/gt.png",
+    "code": "GT",
+    "region": "Americas"
+  },
+  {
+    "name": "Honduras",
+    "population": 9904607,
+    "area": 112492,
+    "density": 88.05,
+    "flag": "https://flagcdn.com/w320/hn.png",
+    "code": "HN",
+    "region": "Americas"
+  },
+  {
+    "name": "Hungary",
+    "population": 9749763,
+    "area": 93028,
+    "density": 104.81,
+    "flag": "https://flagcdn.com/w320/hu.png",
+    "code": "HU",
+    "region": "Europe"
+  },
+  {
+    "name": "India",
+    "population": 1380004385,
+    "area": 3287590,
+    "density": 419.9,
+    "flag": "https://flagcdn.com/w320/in.png",
+    "code": "IN",
+    "region": "Asia"
+  },
+  {
+    "name": "Indonesia",
+    "population": 273523621,
+    "area": 1904569,
+    "density": 143.63,
+    "flag": "https://flagcdn.com/w320/id.png",
+    "code": "ID",
+    "region": "Asia"
+  },
+  {
+    "name": "Iran",
+    "population": 85028759,
+    "area": 1648195,
+    "density": 51.59,
+    "flag": "https://flagcdn.com/w320/ir.png",
+    "code": "IR",
+    "region": "Asia"
+  },
+  {
+    "name": "Iraq",
+    "population": 40222493,
+    "area": 438317,
+    "density": 91.77,
+    "flag": "https://flagcdn.com/w320/iq.png",
+    "code": "IQ",
+    "region": "Asia"
+  },
+  {
+    "name": "Ireland",
+    "population": 4994724,
+    "area": 70273,
+    "density": 71.08,
+    "flag": "https://flagcdn.com/w320/ie.png",
+    "code": "IE",
+    "region": "Europe"
+  },
+  {
+    "name": "Israel",
+    "population": 9216900,
+    "area": 20770,
+    "density": 443.77,
+    "flag": "https://flagcdn.com/w320/il.png",
+    "code": "IL",
+    "region": "Asia"
+  },
+  {
+    "name": "Italy",
+    "population": 60461826,
+    "area": 301336,
+    "density": 200.64,
+    "flag": "https://flagcdn.com/w320/it.png",
+    "code": "IT",
+    "region": "Europe"
+  },
+  {
+    "name": "Ivory Coast",
+    "population": 26378274,
+    "area": 322463,
+    "density": 81.8,
+    "flag": "https://flagcdn.com/w320/ci.png",
+    "code": "CI",
+    "region": "Africa"
+  },
+  {
+    "name": "Japan",
+    "population": 125836021,
+    "area": 377930,
+    "density": 332.95,
+    "flag": "https://flagcdn.com/w320/jp.png",
+    "code": "JP",
+    "region": "Asia"
+  },
+  {
+    "name": "Jordan",
+    "population": 10203140,
+    "area": 89342,
+    "density": 114.2,
+    "flag": "https://flagcdn.com/w320/jo.png",
+    "code": "JO",
+    "region": "Asia"
+  },
+  {
+    "name": "Kazakhstan",
+    "population": 18754440,
+    "area": 2724900,
+    "density": 6.88,
+    "flag": "https://flagcdn.com/w320/kz.png",
+    "code": "KZ",
+    "region": "Asia"
+  },
+  {
+    "name": "Kenya",
+    "population": 53771296,
+    "area": 580367,
+    "density": 92.65,
+    "flag": "https://flagcdn.com/w320/ke.png",
+    "code": "KE",
+    "region": "Africa"
+  },
+  {
+    "name": "Libya",
+    "population": 6871287,
+    "area": 1759541,
+    "density": 3.9,
+    "flag": "https://flagcdn.com/w320/ly.png",
+    "code": "LY",
+    "region": "Africa"
+  },
+  {
+    "name": "Madagascar",
+    "population": 27691018,
+    "area": 587041,
+    "density": 47.17,
+    "flag": "https://flagcdn.com/w320/mg.png",
+    "code": "MG",
+    "region": "Africa"
+  },
+  {
+    "name": "Malaysia",
+    "population": 32365999,
+    "area": 329847,
+    "density": 98.12,
+    "flag": "https://flagcdn.com/w320/my.png",
+    "code": "MY",
+    "region": "Asia"
+  },
+  {
+    "name": "Mali",
+    "population": 22395489,
+    "area": 1240192,
+    "density": 18.06,
+    "flag": "https://flagcdn.com/w320/ml.png",
+    "code": "ML",
+    "region": "Africa"
+  },
+  {
+    "name": "Mexico",
+    "population": 128932753,
+    "area": 1964375,
+    "density": 65.64,
+    "flag": "https://flagcdn.com/w320/mx.png",
+    "code": "MX",
+    "region": "Americas"
+  },
+  {
+    "name": "Morocco",
+    "population": 36910558,
+    "area": 446550,
+    "density": 82.67,
+    "flag": "https://flagcdn.com/w320/ma.png",
+    "code": "MA",
+    "region": "Africa"
+  },
+  {
+    "name": "Mozambique",
+    "population": 32163047,
+    "area": 801590,
+    "density": 40.12,
+    "flag": "https://flagcdn.com/w320/mz.png",
+    "code": "MZ",
+    "region": "Africa"
+  },
+  {
+    "name": "Myanmar",
+    "population": 54409800,
+    "area": 676578,
+    "density": 80.41,
+    "flag": "https://flagcdn.com/w320/mm.png",
+    "code": "MM",
+    "region": "Asia"
+  },
+  {
+    "name": "Nepal",
+    "population": 29136808,
+    "area": 147181,
+    "density": 198,
+    "flag": "https://flagcdn.com/w320/np.png",
+    "code": "NP",
+    "region": "Asia"
+  },
+  {
+    "name": "Netherlands",
+    "population": 17441139,
+    "area": 41543,
+    "density": 419.97,
+    "flag": "https://flagcdn.com/w320/nl.png",
+    "code": "NL",
+    "region": "Europe"
+  },
+  {
+    "name": "New Zealand",
+    "population": 5122600,
+    "area": 270467,
+    "density": 18.94,
+    "flag": "https://flagcdn.com/w320/nz.png",
+    "code": "NZ",
+    "region": "Oceania"
+  },
+  {
+    "name": "Nicaragua",
+    "population": 6624554,
+    "area": 130373,
+    "density": 50.81,
+    "flag": "https://flagcdn.com/w320/ni.png",
+    "code": "NI",
+    "region": "Americas"
+  },
+  {
+    "name": "Niger",
+    "population": 24206644,
+    "area": 1267000,
+    "density": 19.11,
+    "flag": "https://flagcdn.com/w320/ne.png",
+    "code": "NE",
+    "region": "Africa"
+  },
+  {
+    "name": "Nigeria",
+    "population": 206139587,
+    "area": 923768,
+    "density": 223.18,
+    "flag": "https://flagcdn.com/w320/ng.png",
+    "code": "NG",
+    "region": "Africa"
+  },
+  {
+    "name": "Norway",
+    "population": 5379475,
+    "area": 323802,
+    "density": 16.61,
+    "flag": "https://flagcdn.com/w320/no.png",
+    "code": "NO",
+    "region": "Europe"
+  },
+  {
+    "name": "Pakistan",
+    "population": 220892331,
+    "area": 881913,
+    "density": 250.48,
+    "flag": "https://flagcdn.com/w320/pk.png",
+    "code": "PK",
+    "region": "Asia"
+  },
+  {
+    "name": "Panama",
+    "population": 4351267,
+    "area": 75417,
+    "density": 57.7,
+    "flag": "https://flagcdn.com/w320/pa.png",
+    "code": "PA",
+    "region": "Americas"
+  },
+  {
+    "name": "Paraguay",
+    "population": 7132538,
+    "area": 406752,
+    "density": 17.53,
+    "flag": "https://flagcdn.com/w320/py.png",
+    "code": "PY",
+    "region": "Americas"
+  },
+  {
+    "name": "Peru",
+    "population": 32971846,
+    "area": 1285216,
+    "density": 25.65,
+    "flag": "https://flagcdn.com/w320/pe.png",
+    "code": "PE",
+    "region": "Americas"
+  },
+  {
+    "name": "Philippines",
+    "population": 109581085,
+    "area": 342353,
+    "density": 320.09,
+    "flag": "https://flagcdn.com/w320/ph.png",
+    "code": "PH",
+    "region": "Asia"
+  },
+  {
+    "name": "Poland",
+    "population": 37950802,
+    "area": 312679,
+    "density": 121.37,
+    "flag": "https://flagcdn.com/w320/pl.png",
+    "code": "PL",
+    "region": "Europe"
+  },
+  {
+    "name": "Portugal",
+    "population": 10305564,
+    "area": 92090,
+    "density": 111.91,
+    "flag": "https://flagcdn.com/w320/pt.png",
+    "code": "PT",
+    "region": "Europe"
+  },
+  {
+    "name": "Romania",
+    "population": 19286123,
+    "area": 238397,
+    "density": 80.89,
+    "flag": "https://flagcdn.com/w320/ro.png",
+    "code": "RO",
+    "region": "Europe"
+  },
+  {
+    "name": "Russia",
+    "population": 144104080,
+    "area": 17098242,
+    "density": 8.43,
+    "flag": "https://flagcdn.com/w320/ru.png",
+    "code": "RU",
+    "region": "Europe"
+  },
+  {
+    "name": "Rwanda",
+    "population": 12952218,
+    "area": 26338,
+    "density": 491.74,
+    "flag": "https://flagcdn.com/w320/rw.png",
+    "code": "RW",
+    "region": "Africa"
+  },
+  {
+    "name": "Saudi Arabia",
+    "population": 34813867,
+    "area": 2149690,
+    "density": 16.19,
+    "flag": "https://flagcdn.com/w320/sa.png",
+    "code": "SA",
+    "region": "Asia"
+  },
+  {
+    "name": "Senegal",
+    "population": 17196301,
+    "area": 196722,
+    "density": 87.41,
+    "flag": "https://flagcdn.com/w320/sn.png",
+    "code": "SN",
+    "region": "Africa"
+  },
+  {
+    "name": "Somalia",
+    "population": 15893219,
+    "area": 637657,
+    "density": 24.92,
+    "flag": "https://flagcdn.com/w320/so.png",
+    "code": "SO",
+    "region": "Africa"
+  },
+  {
+    "name": "South Africa",
+    "population": 59308690,
+    "area": 1221037,
+    "density": 48.57,
+    "flag": "https://flagcdn.com/w320/za.png",
+    "code": "ZA",
+    "region": "Africa"
+  },
+  {
+    "name": "South Korea",
+    "population": 51780579,
+    "area": 100210,
+    "density": 516.73,
+    "flag": "https://flagcdn.com/w320/kr.png",
+    "code": "KR",
+    "region": "Asia"
+  },
+  {
+    "name": "Spain",
+    "population": 46754783,
+    "area": 505990,
+    "density": 92.42,
+    "flag": "https://flagcdn.com/w320/es.png",
+    "code": "ES",
+    "region": "Europe"
+  },
+  {
+    "name": "Sri Lanka",
+    "population": 21919000,
+    "area": 65610,
+    "density": 333.93,
+    "flag": "https://flagcdn.com/w320/lk.png",
+    "code": "LK",
+    "region": "Asia"
+  },
+  {
+    "name": "Sudan",
+    "population": 43849260,
+    "area": 1886068,
+    "density": 23.25,
+    "flag": "https://flagcdn.com/w320/sd.png",
+    "code": "SD",
+    "region": "Africa"
+  },
+  {
+    "name": "Sweden",
+    "population": 10353442,
+    "area": 450295,
+    "density": 22.99,
+    "flag": "https://flagcdn.com/w320/se.png",
+    "code": "SE",
+    "region": "Europe"
+  },
+  {
+    "name": "Switzerland",
+    "population": 8654622,
+    "area": 41285,
+    "density": 209.63,
+    "flag": "https://flagcdn.com/w320/ch.png",
+    "code": "CH",
+    "region": "Europe"
+  },
+  {
+    "name": "Syria",
+    "population": 21324367,
+    "area": 185180,
+    "density": 115.16,
+    "flag": "https://flagcdn.com/w320/sy.png",
+    "code": "SY",
+    "region": "Asia"
+  },
+  {
+    "name": "Tanzania",
+    "population": 61498437,
+    "area": 945087,
+    "density": 65.07,
+    "flag": "https://flagcdn.com/w320/tz.png",
+    "code": "TZ",
+    "region": "Africa"
+  },
+  {
+    "name": "Thailand",
+    "population": 69950807,
+    "area": 513120,
+    "density": 136.32,
+    "flag": "https://flagcdn.com/w320/th.png",
+    "code": "TH",
+    "region": "Asia"
+  },
+  {
+    "name": "Tunisia",
+    "population": 11818618,
+    "area": 163610,
+    "density": 72.24,
+    "flag": "https://flagcdn.com/w320/tn.png",
+    "code": "TN",
+    "region": "Africa"
+  },
+  {
+    "name": "Turkey",
+    "population": 84339067,
+    "area": 783562,
+    "density": 107.64,
+    "flag": "https://flagcdn.com/w320/tr.png",
+    "code": "TR",
+    "region": "Asia"
+  },
+  {
+    "name": "Uganda",
+    "population": 47123531,
+    "area": 241550,
+    "density": 195.09,
+    "flag": "https://flagcdn.com/w320/ug.png",
+    "code": "UG",
+    "region": "Africa"
+  },
+  {
+    "name": "Ukraine",
+    "population": 43733762,
+    "area": 603550,
+    "density": 72.46,
+    "flag": "https://flagcdn.com/w320/ua.png",
+    "code": "UA",
+    "region": "Europe"
+  },
+  {
+    "name": "United Arab Emirates",
+    "population": 9890402,
+    "area": 83600,
+    "density": 118.31,
+    "flag": "https://flagcdn.com/w320/ae.png",
+    "code": "AE",
+    "region": "Asia"
+  },
+  {
+    "name": "United Kingdom",
+    "population": 67215293,
+    "area": 242900,
+    "density": 276.72,
+    "flag": "https://flagcdn.com/w320/gb.png",
+    "code": "GB",
+    "region": "Europe"
+  },
+  {
+    "name": "United States",
+    "population": 329484123,
+    "area": 9372610,
+    "density": 35.16,
+    "flag": "https://flagcdn.com/w320/us.png",
+    "code": "US",
+    "region": "Americas"
+  },
+  {
+    "name": "Uruguay",
+    "population": 3473727,
+    "area": 176215,
+    "density": 19.71,
+    "flag": "https://flagcdn.com/w320/uy.png",
+    "code": "UY",
+    "region": "Americas"
+  },
+  {
+    "name": "Uzbekistan",
+    "population": 34915100,
+    "area": 448978,
+    "density": 77.77,
+    "flag": "https://flagcdn.com/w320/uz.png",
+    "code": "UZ",
+    "region": "Asia"
+  },
+  {
+    "name": "Venezuela",
+    "population": 28435943,
+    "area": 916445,
+    "density": 31.03,
+    "flag": "https://flagcdn.com/w320/ve.png",
+    "code": "VE",
+    "region": "Americas"
+  },
+  {
+    "name": "Vietnam",
+    "population": 97338583,
+    "area": 331212,
+    "density": 293.89,
+    "flag": "https://flagcdn.com/w320/vn.png",
+    "code": "VN",
+    "region": "Asia"
+  },
+  {
+    "name": "Yemen",
+    "population": 33696614,
+    "area": 527968,
+    "density": 63.82,
+    "flag": "https://flagcdn.com/w320/ye.png",
+    "code": "YE",
+    "region": "Asia"
+  },
+  {
+    "name": "Zambia",
+    "population": 18383956,
+    "area": 752612,
+    "density": 24.43,
+    "flag": "https://flagcdn.com/w320/zm.png",
+    "code": "ZM",
+    "region": "Africa"
+  },
+  {
+    "name": "Zimbabwe",
+    "population": 14862927,
+    "area": 390757,
+    "density": 38.04,
+    "flag": "https://flagcdn.com/w320/zw.png",
+    "code": "ZW",
+    "region": "Africa"
+  }
+]
